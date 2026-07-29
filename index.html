@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M. Sheik Mydheen — Software Engineer & 3D Creative Designer</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Official portfolio of M. Sheik Mydheen — Software Engineer, AI & Data Science Student, Backend Developer, Linux Enthusiast, and 3D Artist blending code with Blender modeling.">
+  <meta name="keywords"
+    content="M Sheik Mydheen, Software Engineer, Backend Developer, 3D Designer, Blender 3D, Linux Server, Python, AI Data Science, Portfolio">
+  <meta name="author" content="M. Sheik Mydheen">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="M. Sheik Mydheen — Software Engineer & 3D Designer">
+  <meta property="og:description"
+    content="I design in 3D and build with code. Software Engineer, AI & Data Science Student, Backend Developer, Linux Enthusiast, and 3D Artist.">
+  <meta property="og:image" content="IMG_20260723_114555.jpg.jpeg">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+
+  <!-- FontAwesome Icons & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Premium Modern Scrapbook Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress"></div>
+
+  <!-- Decorative Paper Edge -->
+  <div class="top-scallop-banner"></div>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-star">✦</span>
+        <span class="brand-name">sheik mydheen</span>
+      </a>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link active">home</a></li>
+        <li><a href="#about" class="nav-link">who i am</a></li>
+        <li><a href="#skills" class="nav-link">skills</a></li>
+        <li><a href="#projects" class="nav-link">projects</a></li>
+        <li><a href="#experience" class="nav-link">experience</a></li>
+        <li><a href="#education" class="nav-link">education</a></li>
+        <li><a href="#certifications" class="nav-link">credentials</a></li>
+        <li><a href="#contact" class="nav-link">contact</a></li>
+        <li>
+          <a href="sheikmydheen resume .pdf" target="_blank" download="M_Sheik_Mydheen_Resume.pdf" class="btn-nav-resume">
+            <i class="fas fa-arrow-down-to-line"></i> resume
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section id="hero" class="hero-section">
+    <div class="container">
+      <div class="glitter-star star-1">✦</div>
+      <div class="glitter-star star-2">✦</div>
+
+      <div class="hero-paper-card reveal">
+        <div class="paper-tape-top"></div>
+
+        <div class="hero-status-row">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            AVAILABLE FOR SOFTWARE &amp; 3D ROLES
+          </div>
+          <span class="hero-year-chip">Portfolio '26</span>
+        </div>
+
+        <div class="hero-grid">
+          <!-- Hero Text -->
+          <div class="hero-main-content">
+            <div class="hero-greeting">Hi there, I'm</div>
+            <h1 class="hero-name-title">M. Sheik Mydheen</h1>
+
+            <div class="hero-typing-box">
+              <span class="typing-static">I am a </span>
+              <span class="typing-dynamic" id="typing-text"></span>
+              <span class="typing-cursor">|</span>
+            </div>
+
+            <p class="hero-bio">
+              "I design in <strong>3D</strong> and build with <strong>code</strong>."
+              A Bachelor of AI &amp; Data Science student blending backend software engineering, Linux server administration,
+              and 3D artist workflows into one cohesive creative engineering practice.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="https://github.com/mydheensheik575-spe" target="_blank" class="btn-primary">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a href="https://www.hackerrank.com/sheikmydheen139" target="_blank" class="btn-secondary">
+                <i class="fab fa-hackerrank"></i> HackerRank
+              </a>
+              <a href="sheikmydheen resume .pdf" target="_blank" download="M_Sheik_Mydheen_Resume.pdf" class="btn-secondary">
+                <i class="fas fa-file-pdf"></i> Resume PDF
+              </a>
+              <a href="https://www.linkedin.com/in/sheik-mydheen-9b5b03268/" target="_blank" class="btn-accent">
+                <i class="fab fa-linkedin-in"></i> LinkedIn
+              </a>
+            </div>
+
+            <!-- Tech Chips -->
+            <div class="hero-tech-chips">
+              <span class="tech-chip">Python 3.11</span>
+              <span class="tech-chip">Ubuntu Linux</span>
+              <span class="tech-chip">Blender 3D</span>
+              <span class="tech-chip">Autodesk Fusion</span>
+              <span class="tech-chip">Cloudflare Tunnels</span>
+              <span class="tech-chip">Networking</span>
+            </div>
+          </div>
+
+          <!-- Hero Polaroid Photo -->
+          <div class="hero-photo-container">
+            <div class="polaroid-frame">
+              <div class="paper-tape-corner"></div>
+              <div class="polaroid-img-box">
+                <img src="IMG_20260723_114555.jpg.jpeg" alt="M. Sheik Mydheen" class="polaroid-img">
+              </div>
+              <div class="polaroid-caption">M. Sheik Mydheen</div>
+              <span class="polaroid-badge">CREATIVE DEV</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. WHO I AM (ABOUT) SECTION -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="glitter-star star-3">✦</div>
+
+      <div class="section-header-wrap reveal">
+        <span class="section-tag">about me</span>
+        <h2 class="section-title">who i am</h2>
+        <p class="section-subtitle">Bridging logical backend development with 3D art &amp; creative vision.</p>
+      </div>
+
+      <div class="about-card reveal">
+        <div class="about-grid">
+          <div class="about-text-content">
+            <p>
+              I am an AI &amp; Data Science student driven by a passion for backend engineering, Linux systems, and 3D modeling.
+              Whether configuring headless Ubuntu Linux servers with secure Cloudflare Tunnels or rendering complex 3D scenes in Blender Cycles,
+              I bring meticulous engineering rigor and a strong aesthetic eye to every project.
+            </p>
+
+            <div class="about-info-chips">
+              <div class="info-chip-card">
+                <div class="chip-label">Degree</div>
+                <div class="chip-value">B.Tech AI &amp; Data Science (24–28)</div>
+              </div>
+              <div class="info-chip-card">
+                <div class="chip-label">Institution</div>
+                <div class="chip-value">J.P. College of Engineering</div>
+              </div>
+              <div class="info-chip-card">
+                <div class="chip-label">Core Focus</div>
+                <div class="chip-value">Backend, Linux, 3D Renders</div>
+              </div>
+              <div class="info-chip-card">
+                <div class="chip-label">Location</div>
+                <div class="chip-value">Keela Veeranam, Tamil Nadu</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-photo-wrapper">
+            <div class="stamp-frame-white">
+              <img src="IMG_20260723_114555.jpg.jpeg" alt="Sheik Mydheen Profile" class="stamp-img">
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. SKILLS SECTION -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header-wrap reveal">
+        <span class="section-tag">capabilities</span>
+        <h2 class="section-title">skills &amp; tools</h2>
+        <p class="section-subtitle">Technical proficiency across software engineering, server systems, and 3D modeling.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Skill 1 -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fab fa-python"></i></div>
+            <span class="tech-chip">Core Language</span>
+          </div>
+          <h3 class="skill-title">Python Programming</h3>
+          <p class="skill-desc">Algorithms, data structures, file I/O handling, and HackerRank verified problem solving.</p>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fab fa-linux"></i></div>
+            <span class="tech-chip">Infrastructure</span>
+          </div>
+          <h3 class="skill-title">Linux &amp; Server Admin</h3>
+          <p class="skill-desc">Headless Ubuntu Server setup, remote SSH security, systemd services, Cloudflare Tunnels.</p>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fas fa-cube"></i></div>
+            <span class="tech-chip">3D Design</span>
+          </div>
+          <h3 class="skill-title">3D Modeling &amp; Rendering</h3>
+          <p class="skill-desc">Blender 3.x Cycles &amp; EEVEE, studio lighting, materials, and Autodesk Fusion CAD.</p>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fas fa-network-wired"></i></div>
+            <span class="tech-chip">Networking</span>
+          </div>
+          <h3 class="skill-title">Computer Networking</h3>
+          <p class="skill-desc">IPv4 addressing, CIDR subnetting, packet routing, Wireshark, and CLI ping diagnostics.</p>
+        </div>
+
+        <!-- Skill 5 -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fas fa-shield-halved"></i></div>
+            <span class="tech-chip">Security</span>
+          </div>
+          <h3 class="skill-title">Ethical Hacking &amp; Defense</h3>
+          <p class="skill-desc">Cyber Sentinel internship training, security fundamentals, digital defense essentials.</p>
+        </div>
+
+        <!-- Skill 6 -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <div class="skill-icon-box"><i class="fas fa-code"></i></div>
+            <span class="tech-chip">Frontend</span>
+          </div>
+          <h3 class="skill-title">Creative Web Engineering</h3>
+          <p class="skill-desc">HTML5, CSS3 layout systems, responsive UX design, modern JavaScript, and UI animation.</p>
+        </div>
+
+      </div>
+
+      <!-- HackerRank Badges Showcase Card -->
+      <div class="hackerrank-showcase-card reveal">
+        <div class="hackerrank-header">
+          <div class="hackerrank-user-info">
+            <div class="hackerrank-icon-circle"><i class="fab fa-hackerrank"></i></div>
+            <div>
+              <h3 class="hackerrank-title">HackerRank Coding Badges &amp; Practice</h3>
+              <span class="hackerrank-handle">@sheikmydheen139</span>
+            </div>
+          </div>
+          <a href="https://www.hackerrank.com/sheikmydheen139" target="_blank" class="btn-hackerrank">
+            <i class="fab fa-hackerrank"></i> View HackerRank Profile
+          </a>
+        </div>
+
+        <div class="hackerrank-badges-grid">
+          <div class="hr-badge-item">
+            <div class="hr-badge-icon" style="color: #3776AB;"><i class="fab fa-python"></i></div>
+            <div class="hr-badge-name">Python</div>
+            <div class="hr-badge-stars">★★★</div>
+          </div>
+
+          <div class="hr-badge-item">
+            <div class="hr-badge-icon" style="color: #ED8B00;"><i class="fab fa-java"></i></div>
+            <div class="hr-badge-name">Java</div>
+            <div class="hr-badge-stars">★★</div>
+          </div>
+
+          <div class="hr-badge-item">
+            <div class="hr-badge-icon" style="color: #FF4FA2;"><i class="fas fa-calendar-check"></i></div>
+            <div class="hr-badge-name">30 Days Code</div>
+            <div class="hr-badge-stars">★★</div>
+          </div>
+
+          <div class="hr-badge-item">
+            <div class="hr-badge-icon" style="color: #6AA9FF;"><i class="fas fa-chart-bar"></i></div>
+            <div class="hr-badge-name">Statistics</div>
+            <div class="hr-badge-stars">★★</div>
+          </div>
+
+          <div class="hr-badge-item">
+            <div class="hr-badge-icon" style="color: #7BC67B;"><i class="fas fa-brain"></i></div>
+            <div class="hr-badge-name">Problem Solving</div>
+            <div class="hr-badge-stars">★</div>
+          </div>
+        </div>
+
+        <!-- HackerRank Profile Screenshot Preview -->
+        <div class="hackerrank-preview-wrapper"
+          onclick="openLightbox('hackerrank_profile.png', 'HackerRank Profile Screenshot — @sheikmydheen139', 'Verified HackerRank badges in Python (3-Star), Java (2-Star), 30 Days of Code, Statistics, and Problem Solving.')">
+          <img src="hackerrank_profile.png" alt="HackerRank Profile Overview" class="hackerrank-preview-img">
+          <div class="hackerrank-preview-overlay">
+            <i class="fas fa-expand"></i> Click to Enlarge
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. PROJECTS SHOWCASE -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header-wrap reveal">
+        <span class="section-tag">portfolio</span>
+        <h2 class="section-title">featured projects</h2>
+        <p class="section-subtitle">A curated collection of 3D modeling renders, Linux server projects, and Python code.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="project-filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">all projects</button>
+        <button class="filter-btn" data-filter="3d">3d renders</button>
+        <button class="filter-btn" data-filter="server">linux &amp; systems</button>
+        <button class="filter-btn" data-filter="python">python code</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal" data-category="3d">
+          <div class="project-img-wrapper"
+            onclick="openLightbox('1.png', 'Minimalist Wooden Table (3D Render)', 'Low-poly wooden coffee table rendered with Cycles in Blender. Focus on studio lighting, reflective shadow, and procedural wood texturing.')">
+            <span class="project-category-badge">3D Render</span>
+            <img src="1.png" alt="Minimalist Wooden Table" class="project-img">
+          </div>
+          <div class="project-content-glass">
+            <h3 class="project-title">Minimalist Wooden Table</h3>
+            <p class="project-desc">
+              Low-poly 3D wooden table composition modeled in Blender and rendered with Cycles engine. Explores studio three-point lighting, shadow softness, and realistic wood grain.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag-pill">Blender 3.x</span>
+              <span class="project-tag-pill">Cycles</span>
+              <span class="project-tag-pill">Lighting</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-card-action primary"
+                onclick="openLightbox('1.png', 'Minimalist Wooden Table (3D Render)', 'Low-poly wooden coffee table rendered with Cycles in Blender.')">
+                <i class="fas fa-expand"></i> View High-Res
+              </button>
+              <a href="https://github.com/mydheensheik575-spe" target="_blank" class="btn-card-action outline">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal" data-category="3d">
+          <div class="project-img-wrapper"
+            onclick="openLightbox('2.png', 'Stylized Refreshment Kiosk (3D Render)', 'Architectural kiosk counter render featuring glass material shaders, striped awning canvas, and ambient environment lighting.')">
+            <span class="project-category-badge">3D Render</span>
+            <img src="2.png" alt="Stylized Refreshment Kiosk" class="project-img">
+          </div>
+          <div class="project-content-glass">
+            <h3 class="project-title">Stylized Refreshment Kiosk</h3>
+            <p class="project-desc">
+              Architectural mini-kiosk composition combining prop modeling (glassware, striped awning, wooden seating) with vibrant studio backdrop lighting.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag-pill">Blender 3.x</span>
+              <span class="project-tag-pill">EEVEE / Cycles</span>
+              <span class="project-tag-pill">Props</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-card-action primary"
+                onclick="openLightbox('2.png', 'Stylized Refreshment Kiosk (3D Render)', 'Architectural kiosk render in Blender.')">
+                <i class="fas fa-expand"></i> View High-Res
+              </button>
+              <a href="https://github.com/mydheensheik575-spe" target="_blank" class="btn-card-action outline">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal" data-category="3d">
+          <div class="project-img-wrapper"
+            onclick="openLightbox('class room.png', 'Classroom Interior (3D Render)', 'Full interior classroom render exploring desk instancing, chalkboard detailing, and architectural raytracing lighting.')">
+            <span class="project-category-badge">3D Render</span>
+            <img src="class room.png" alt="Classroom Interior" class="project-img">
+          </div>
+          <div class="project-content-glass">
+            <h3 class="project-title">Classroom Interior Scene</h3>
+            <p class="project-desc">
+              Full interior classroom environment render exploring repeated furniture layout, desk instancing, chalkboard detailing, and realistic window lighting.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag-pill">Blender 3.x</span>
+              <span class="project-tag-pill">Architecture</span>
+              <span class="project-tag-pill">Cycles</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-card-action primary"
+                onclick="openLightbox('class room.png', 'Classroom Interior (3D Render)', 'Classroom architectural render in Blender.')">
+                <i class="fas fa-expand"></i> View High-Res
+              </button>
+              <a href="https://github.com/mydheensheik575-spe" target="_blank" class="btn-card-action outline">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card reveal" data-category="server">
+          <div class="project-img-wrapper"
+            onclick="openLightbox('server_render.png', 'Home Linux Server Infrastructure', 'Self-hosted Ubuntu Server rack infrastructure diagram featuring Cloudflare Tunnels, SSH keys, and systemd services.')">
+            <span class="project-category-badge">Linux &amp; Systems</span>
+            <img src="server_render.png" alt="Home Linux Server" class="project-img">
+          </div>
+          <div class="project-content-glass">
+            <h3 class="project-title">Home Linux Server Infrastructure</h3>
+            <p class="project-desc">
+              Headless Ubuntu Server self-hosted environment configured with Cloudflare Tunnels, remote SSH key authentication, systemd service management, and uptime monitoring.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag-pill">Ubuntu Server</span>
+              <span class="project-tag-pill">Cloudflare</span>
+              <span class="project-tag-pill">SSH</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-card-action primary"
+                onclick="openLightbox('server_render.png', 'Home Linux Server Infrastructure', 'Self-hosted Linux server setup.')">
+                <i class="fas fa-diagram-project"></i> Diagram View
+              </button>
+              <a href="https://github.com/mydheensheik575-spe" target="_blank" class="btn-card-action outline">
+                <i class="fab fa-github"></i> Docs
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card reveal" data-category="server">
+          <div class="project-content-glass" style="justify-content: center;">
+            <span class="project-category-badge" style="position: static; display: inline-block; width: max-content; margin-bottom: 1rem;">Networking Lab</span>
+            <h3 class="project-title">Networking Lab &amp; Diagnostics</h3>
+            <p class="project-desc">
+              Network topology simulation focusing on IPv4 addressing, CIDR subnetting, Ping latency diagnostics, packet routing, and Wireshark trace analysis.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag-pill">Linux CLI</span>
+              <span class="project-tag-pill">Wireshark</span>
+              <span class="project-tag-pill">Packet Tracer</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/mydheensheik575-spe" target="_blank" class="btn-card-action primary">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card reveal" data-category="python">
+          <div class="project-content-glass" style="justify-content: center;">
+            <span class="project-category-badge" style="position: static; display: inline-block; width: max-content; margin-bottom: 1rem;">Python Code</span>
+            <h3 class="project-title">Python Scripts &amp; Automation</h3>
+            <p class="project-desc">
+              Console utilities, automated file indexing systems, text parsers, and HackerRank verified algorithm solutions in Python 3.11.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag-pill">Python 3.11</span>
+              <span class="project-tag-pill">File I/O</span>
+              <span class="project-tag-pill">Algorithms</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/mydheensheik575-spe" target="_blank" class="btn-card-action primary">
+                <i class="fab fa-github"></i> View Scripts
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. EXPERIENCE SECTION -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header-wrap reveal">
+        <span class="section-tag">timeline</span>
+        <h2 class="section-title">experience &amp; background</h2>
+        <p class="section-subtitle">Practical hands-on training, server administration, and academic milestones.</p>
+      </div>
+
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
+
+        <!-- Node 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-node"><i class="fas fa-shield-alt"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-date">2026 INTERNSHIP</div>
+            <h3 class="timeline-role-title">Cyber Sentinel Internship — Inspire Softech</h3>
+            <p class="timeline-desc">
+              Completed an intensive 2-week internship covering Ethical Hacking &amp; Digital Defense Essentials with Inspire Softech Solutions while mastering Autodesk Fusion 3D CAD modeling.
+            </p>
+          </div>
+        </div>
+
+        <!-- Node 2 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-node"><i class="fas fa-server"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-date">2025 – 2026</div>
+            <h3 class="timeline-role-title">Backend &amp; Linux Server Infrastructure</h3>
+            <p class="timeline-desc">
+              Engineered a self-hosted headless Ubuntu Linux home server with Cloudflare Tunnels, remote SSH key authentication, and earned HackerRank Python &amp; Problem Solving certifications.
+            </p>
+          </div>
+        </div>
+
+        <!-- Node 3 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-node"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-date">2024 – PRESENT</div>
+            <h3 class="timeline-role-title">B.Tech Artificial Intelligence &amp; Data Science</h3>
+            <p class="timeline-desc">
+              Pursuing undergraduate degree at J.P. College of Engineering, combining fundamental computer science concepts with creative 3D design practice.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. EDUCATION SECTION -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header-wrap reveal">
+        <span class="section-tag">academics</span>
+        <h2 class="section-title">education &amp; learning</h2>
+        <p class="section-subtitle">Formal degree and government-backed skill initiatives.</p>
+      </div>
+
+      <div class="education-grid">
+        <div class="edu-card reveal">
+          <div class="edu-year">2024 – 2028</div>
+          <h3 class="edu-institution">J.P. College of Engineering</h3>
+          <span class="edu-badge">B.Tech AI &amp; Data Science</span>
+        </div>
+
+        <div class="edu-card reveal">
+          <div class="edu-year">2025 – 2026</div>
+          <h3 class="edu-institution">Naan Mudhalvan &amp; Microsoft</h3>
+          <span class="edu-badge">Digital &amp; Employability Skills</span>
+        </div>
+
+        <div class="edu-card reveal">
+          <div class="edu-year">2026</div>
+          <h3 class="edu-institution">Inspire Softech &amp; Autodesk</h3>
+          <span class="edu-badge">Ethical Hacking &amp; 3D Fusion</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CREDENTIALS SECTION -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <div class="section-header-wrap reveal">
+        <span class="section-tag">verified</span>
+        <h2 class="section-title">credentials &amp; certificates</h2>
+        <p class="section-subtitle">Verified certifications in cybersecurity, 3D modeling, and programming.</p>
+      </div>
+
+      <div class="cert-grid">
+
+        <a href="Cyber Sentinel Ethical Hacking &amp; Digital Defense Essentials.pdf" target="_blank" class="cert-card reveal">
+          <div class="cert-icon">🛡️</div>
+          <h3 class="cert-title">Cyber Sentinel: Ethical Hacking</h3>
+          <span class="cert-issuer">Inspire Softech Solutions</span>
+          <span class="cert-link"><i class="fas fa-file-pdf"></i> Open Certificate PDF</span>
+        </a>
+
+        <a href="Introduction to 3D Modeling using Fusion.pdf" target="_blank" class="cert-card reveal">
+          <div class="cert-icon">🧊</div>
+          <h3 class="cert-title">3D Modeling using Fusion</h3>
+          <span class="cert-issuer">Autodesk Certified</span>
+          <span class="cert-link"><i class="fas fa-file-pdf"></i> Open Certificate PDF</span>
+        </a>
+
+        <a href="Foundation Skills for Employability.pdf" target="_blank" class="cert-card reveal">
+          <div class="cert-icon">🎓</div>
+          <h3 class="cert-title">Employability Skills</h3>
+          <span class="cert-issuer">Naan Mudhalvan (Scopik)</span>
+          <span class="cert-link"><i class="fas fa-file-pdf"></i> Open Certificate PDF</span>
+        </a>
+
+        <a href="Digital Skills.pdf" target="_blank" class="cert-card reveal">
+          <div class="cert-icon">💻</div>
+          <h3 class="cert-title">Digital Skills Certification</h3>
+          <span class="cert-issuer">Naan Mudhalvan (Microsoft)</span>
+          <span class="cert-link"><i class="fas fa-file-pdf"></i> Open Certificate PDF</span>
+        </a>
+
+        <a href="Problem Solving (Basic).pdf" target="_blank" class="cert-card reveal">
+          <div class="cert-icon">⚡</div>
+          <h3 class="cert-title">Problem Solving (Basic)</h3>
+          <span class="cert-issuer">HackerRank Verified</span>
+          <span class="cert-link"><i class="fas fa-file-pdf"></i> Open Certificate PDF</span>
+        </a>
+
+        <a href="Python (Basic).pdf" target="_blank" class="cert-card reveal">
+          <div class="cert-icon">🐍</div>
+          <h3 class="cert-title">Python Programming</h3>
+          <span class="cert-issuer">HackerRank Verified</span>
+          <span class="cert-link"><i class="fas fa-file-pdf"></i> Open Certificate PDF</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CONTACT SECTION -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header-wrap reveal">
+        <span class="section-tag">get in touch</span>
+        <h2 class="section-title">contact me</h2>
+        <p class="section-subtitle">Let's discuss software engineering roles, 3D modeling, or server setups.</p>
+      </div>
+
+      <div class="contact-card-glass reveal">
+        <div class="contact-grid">
+
+          <!-- Contact Details -->
+          <div class="contact-info-side">
+            <h3>Let's Connect!</h3>
+            <p>Have an inquiry or opportunity? Feel free to reach out directly via phone or email.</p>
+
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-detail-text">
+                <span class="contact-detail-label">Phone</span>
+                <span class="contact-detail-val">
+                  +91 9786714956
+                  <button class="btn-copy" onclick="copyToClipboard('9786714956', 'Phone copied to clipboard!')" title="Copy Phone">
+                    <i class="far fa-copy"></i>
+                  </button>
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-detail-text">
+                <span class="contact-detail-label">Email</span>
+                <span class="contact-detail-val">
+                  mydheensheik575@gmail.com
+                  <button class="btn-copy" onclick="copyToClipboard('mydheensheik575@gmail.com', 'Email copied to clipboard!')" title="Copy Email">
+                    <i class="far fa-copy"></i>
+                  </button>
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon"><i class="fas fa-location-dot"></i></div>
+              <div class="contact-detail-text">
+                <span class="contact-detail-label">Location</span>
+                <span class="contact-detail-val">Keela Veeranam, Tamil Nadu</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form-side" id="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="contact-form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" class="contact-input" placeholder="e.g. Alex Smith" required>
+            </div>
+
+            <div class="contact-form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" class="contact-input" placeholder="e.g. alex@example.com" required>
+            </div>
+
+            <div class="contact-form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" class="contact-input" placeholder="e.g. Software Role / 3D Design Project" required>
+            </div>
+
+            <div class="contact-form-group">
+              <label for="message">Message</label>
+              <textarea id="message" class="contact-input" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; Developed by <strong>M. Sheik Mydheen</strong> &copy; 2026. All rights reserved. ✦</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="lightbox-modal" tabindex="-1" aria-hidden="true">
+    <div class="lightbox-backdrop" onclick="closeLightbox()"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close Lightbox">&times;</button>
+      <img src="" alt="Full Render" class="lightbox-img" id="lightbox-img">
+      <div class="lightbox-details">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-desc" style="color: var(--text-muted); margin-top: 0.5rem;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-notification" class="toast-notification">
+    <span id="toast-message">Copied to clipboard!</span> ✦
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" onclick="scrollToTop()">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+
+</html>
